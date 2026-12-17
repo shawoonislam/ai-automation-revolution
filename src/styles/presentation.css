@@ -1,0 +1,49 @@
+.grad-text {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.glass {
+  background: linear-gradient(180deg, rgba(23, 35, 59, .72), rgba(13, 19, 34, .72));
+  border: 1px solid rgba(166, 177, 197, .14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.card {
+  background: linear-gradient(180deg, #121C31 0%, #0F1729 100%);
+  border: 1px solid rgba(166, 177, 197, .13);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px -30px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.04);
+}
+.card-glow { box-shadow: 0 0 0 1px rgba(83,183,255,.45), 0 0 40px -8px rgba(83,183,255,.45), 0 20px 60px -30px rgba(0,0,0,.8); }
+.hairline { border: 1px solid rgba(166, 177, 197, .13); }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-radius: 999px;
+  font-size: 16px; font-weight: 600; letter-spacing: .02em;
+  background: rgba(57, 139, 255, .12); color: #9FD3FF; border: 1px solid rgba(83,183,255,.28);
+}
+.kicker { font-size: 16px; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--cyan); }
+.bn { font-family: 'Noto Sans Bengali', Inter, sans-serif; }
+.stage-grid {
+  background-image:
+    linear-gradient(rgba(83,183,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(83,183,255,.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.dot-grid {
+  background-image: radial-gradient(rgba(166,177,197,.16) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+[data-step] { opacity: 0; visibility: hidden; }
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+.json-key { color: #9FD3FF; }
+.json-str { color: #28DFA0; }
+.json-num { color: #FFBD59; }
+.json-bool { color: #9B7BFF; }
+.json-null { color: #FF5D70; }
